@@ -123,3 +123,68 @@ features are not yet implemented.
 - Designers can access only their own products and orders.
 - Admin privileges must not be assigned through public registration.
 - No online payment gateway is required for the MVP.
+
+## 12. Development Approach and Tools
+
+### Development Approach
+- Follow an incremental, module-by-module development approach.
+- Complete and test each module before integrating it.
+- Use Laravel MVC architecture to separate models, views and controllers.
+- Use database migrations to manage schema changes.
+- Use Git branches and commits to track development progress.
+- Test role permissions and order workflows throughout development.
+
+### Development Tools
+- Visual Studio Code: Code editor.
+- Ubuntu WSL: Development environment.
+- PHP and Laravel: Backend development.
+- Composer: PHP dependency management.
+- MariaDB: Relational database.
+- Blade, HTML, Tailwind CSS and JavaScript: User interface.
+- Vite and npm: Frontend asset management.
+- Git and GitHub: Version control and source code hosting.
+
+## 13. Risk Register and Mitigation
+
+| Risk | Possible Impact | Mitigation |
+|---|---|---|
+| Technology stack not confirmed | Rework may be required | Obtain mentor/client approval before expanding implementation |
+| Mixed-designer cart handling unclear | Incorrect order routing | Confirm order splitting rules before checkout development |
+| Unauthorized data access | Exposure of designer or buyer data | Implement role-based authorization and ownership checks |
+| Invalid product images | Upload failures or security issues | Validate file type, size and storage permissions |
+| Stock changes during checkout | Overselling products | Use database transactions and stock validation |
+| Notification method unclear | Designers may miss new orders | Confirm notification requirements |
+| Hosting limitations | Deployment delays | Verify PHP, database and image storage support before Week 6 |
+
+## 14. Client Clarification Questions
+
+1. Is Laravel 13 with MariaDB acceptable, or must we follow the supplied Next.js, Node.js and PostgreSQL stack?
+2. If a buyer purchases products from multiple designers, should the system create one main order with separate designer orders?
+3. Which order statuses should designers be allowed to update?
+4. Should designers receive email notifications, dashboard notifications, or both?
+5. Are there any required product image formats and upload size limits?
+6. Will the client provide hosting, domain and deployment credentials?
+7. What administrative permissions are expected for the marketplace administrator?
+8. Should stock be reduced immediately when the buyer confirms the order?
+
+## 15. Deployment Timeline
+
+- Weeks 2–5: Architecture and core marketplace development.
+- Week 6: Initial live deployment and designer dashboard.
+- Week 7: Integration testing and acceptance criteria verification.
+- Week 8: Final delivery, documentation and demonstration.
+
+The live marketplace is not yet deployed. Deployment is planned for Week 6.
+
+## 16. Week 2 Completion Status
+
+- Laravel and PHP environment verified.
+- MariaDB connection and existing migrations verified.
+- Project structure and dependencies reviewed.
+- Proposed application architecture documented.
+- Database relationships and business rules documented.
+- Development tools and approach documented.
+- Risks, mitigations and client questions documented.
+
+Technology stack approval remains pending.
+Marketplace features and live deployment remain future milestones.
