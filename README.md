@@ -120,3 +120,56 @@ The marketplace modules will be developed and tested progressively according to 
 ## Repository
 
 https://github.com/priyankagowdak011-dotcom/threads-unite
+
+## Week 1 - Data Pack Findings
+
+### fullstack_ecommerce_schema.sql
+
+Contains seven tables: users, categories, products,
+orders, order_items, cart and reviews.
+
+Supports product catalogues, image references, carts
+and basic order creation.
+
+Gaps: No designer roles, designer profiles, product
+ownership, designer-specific orders or notifications.
+Images are stored as JSON references, but image upload
+is not defined. Product variants and address tables
+are also missing.
+
+### fullstack_ecommerce_requirements.txt
+
+Contains catalogue, search, cart, checkout, order
+management, payments and seller/admin requirements.
+
+Supports buyer shopping flows, product management
+and basic order dashboard planning.
+
+Gaps: It describes a different retailer using Next.js,
+Node.js and PostgreSQL. It also requires Razorpay,
+which conflicts with ThreadsUnite's confirm-order MVP.
+
+### fullstack_ecommerce_api_spec.txt
+
+Contains product, cart, checkout, order, return
+and review endpoints.
+
+Supports buyer browsing, cart and order creation.
+
+Gaps: No designer registration, product creation,
+image upload, designer-specific order routing,
+notifications or designer order status updates.
+
+### Conclusion
+
+The supplied data pack is a generic ShopNest
+e-commerce reference, not a complete ThreadsUnite
+marketplace specification. It partially supports
+the first four acceptance criteria but provides
+no deployment instructions.
+
+The ThreadsUnite client brief will guide MVP
+development. Stack approval, designer order routing,
+notification methods and hosting require clarification.
+No real payment gateway will be implemented.
+
